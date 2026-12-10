@@ -12,5 +12,9 @@ tapping, or pressing a key anywhere on the page starts it. Playback retries do
 not restart a track that is already playing. The audio is hosted locally and
 uses metadata preloading so the full recording need not load before playback.
 
+Link previews use the requested Grabify title, description, and locally hosted
+logo in `assets/discord-preview.png`. This is preview metadata only; it adds no
+tracking or changes to the black/white cycle and music.
+
 Earlier versions of the website are preserved in Git history.
 The private Roblox analytics collector remains separate from this website.
